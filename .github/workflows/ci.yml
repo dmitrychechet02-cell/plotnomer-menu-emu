@@ -117,7 +117,7 @@ jobs:
       - name: Полный отчёт npm audit
         run: npm audit --json > audit-report.json || true
       - name: Проверка секретов (gitleaks)
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: OWASP-правила (Semgrep)
